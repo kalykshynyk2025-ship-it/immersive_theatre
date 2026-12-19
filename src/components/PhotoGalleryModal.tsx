@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { X, ExternalLink, Download } from 'lucide-react';
+import { assetUrl } from '../lib/asset';
 
 interface PhotoGalleryModalProps {
   isOpen: boolean;
@@ -30,6 +31,8 @@ export const PhotoGalleryModal: React.FC<PhotoGalleryModalProps> = ({
 
   if (!isOpen || !photoUrl) return null;
 
+  const resolvedPhotoUrl = assetUrl(photoUrl);
+
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 md:p-10 bg-black/90 backdrop-blur-md animate-in fade-in duration-200">
       <div className="relative max-w-5xl w-full max-h-[90vh] flex flex-col items-center">
@@ -41,7 +44,7 @@ export const PhotoGalleryModal: React.FC<PhotoGalleryModalProps> = ({
 
           <div className="flex items-center gap-3">
             <a
-              href={photoUrl}
+              href={resolvedPhotoUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="text-xs text-[#C59438] hover:text-amber-200 flex items-center gap-1 transition-colors"
@@ -64,7 +67,7 @@ export const PhotoGalleryModal: React.FC<PhotoGalleryModalProps> = ({
         {/* Image Container */}
         <div className="relative w-full max-h-[78vh] flex items-center justify-center overflow-hidden rounded-xl bg-black/40">
           <img
-            src={photoUrl}
+            src={resolvedPhotoUrl}
             alt={title}
             className="max-w-full max-h-[78vh] object-contain rounded-lg shadow-2xl"
           />

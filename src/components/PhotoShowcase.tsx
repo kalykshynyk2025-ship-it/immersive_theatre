@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Camera, ExternalLink, Eye, Sparkles } from 'lucide-react';
+import { assetUrl } from '../lib/asset';
 
 interface PhotoItem {
   url: string;
@@ -278,7 +279,7 @@ export const PhotoShowcase: React.FC<PhotoShowcaseProps> = ({ onOpenPhotoModal }
               className="group relative rounded-xl overflow-hidden bg-[#24252D] border border-white/10 aspect-[4/3] flex flex-col justify-end shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-1"
             >
               <img
-                src={item.url}
+                src={assetUrl(item.url)}
                 alt={item.caption}
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 loading="lazy"

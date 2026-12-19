@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { PERFORMANCE_YALISE_KECHE } from '../data';
+import { assetUrl } from '../lib/asset';
 import { Drama, Sparkles, Music, Users, ShieldCheck, ExternalLink, Eye, ArrowRight } from 'lucide-react';
 
 interface ImmersivePerformanceProps {
@@ -46,7 +47,7 @@ export const ImmersivePerformance: React.FC<ImmersivePerformanceProps> = ({
           <div className="lg:col-span-7 space-y-4">
             <div className="relative rounded-2xl overflow-hidden aspect-[16/10] bg-[#1E2027] border border-white/10 group shadow-2xl">
               <img
-                src={perf.photos[selectedPhotoIdx]}
+                src={assetUrl(perf.photos[selectedPhotoIdx])}
                 alt={`Спектакль Ялысе кече - сцена ${selectedPhotoIdx + 1}`}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
@@ -88,7 +89,7 @@ export const ImmersivePerformance: React.FC<ImmersivePerformanceProps> = ({
                   }`}
                 >
                   <img
-                    src={img}
+                    src={assetUrl(img)}
                     alt={`Миниатюра ${i + 1}`}
                     className="w-full h-full object-cover"
                     loading="lazy"

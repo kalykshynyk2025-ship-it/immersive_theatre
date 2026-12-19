@@ -1,5 +1,6 @@
 import React from 'react';
 import { FORMATS } from '../data';
+import { assetUrl } from '../lib/asset';
 import { ArrowRight } from 'lucide-react';
 
 interface FormatsProps {
@@ -53,7 +54,7 @@ export const Formats: React.FC<FormatsProps> = ({ onOpenConsultation }) => {
               {/* Image Container with tag */}
               <div className="relative h-56 overflow-hidden bg-neutral-900">
                 <img
-                  src={item.image}
+                  src={assetUrl(item.image)}
                   alt={item.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"

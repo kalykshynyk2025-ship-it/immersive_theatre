@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { CASES_STATS, CASES } from '../data';
+import { assetUrl } from '../lib/asset';
 import { Building2, ArrowRight, Sparkles, MapPin, Eye, ExternalLink } from 'lucide-react';
 
 interface CasesProps {
@@ -111,7 +112,7 @@ export const Cases: React.FC<CasesProps> = ({ onOpenConsultation, onOpenPhotoMod
         <div className="bg-[#1C1D24] border border-white/15 rounded-2xl overflow-hidden shadow-2xl grid grid-cols-1 lg:grid-cols-12 items-stretch text-left">
           <div className="lg:col-span-5 relative h-72 lg:h-auto min-h-[300px] bg-neutral-900 group">
             <img
-              src={activeCase.image}
+              src={assetUrl(activeCase.image)}
               alt={activeCase.title}
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 cursor-pointer"
               onClick={() => onOpenPhotoModal?.(activeCase.image, activeCase.title)}

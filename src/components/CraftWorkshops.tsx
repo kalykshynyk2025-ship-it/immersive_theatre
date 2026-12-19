@@ -1,6 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { WORKSHOPS, WORKSHOP_PRICING } from '../data';
 import { Workshop } from '../types';
+import { assetUrl } from '../lib/asset';
 import { Clock, Users, ChevronLeft, ChevronRight, CheckSquare, Sparkles, SlidersHorizontal, Eye } from 'lucide-react';
 
 interface CraftWorkshopsProps {
@@ -110,7 +111,7 @@ export const CraftWorkshops: React.FC<CraftWorkshopsProps> = ({ onOpenConsultati
                 {/* Photo */}
                 <div className="relative h-48 overflow-hidden bg-neutral-200">
                   <img
-                    src={workshop.image}
+                    src={assetUrl(workshop.image)}
                     alt={workshop.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 cursor-pointer"
                     onClick={() => onOpenPhotoModal?.(workshop.image, workshop.name)}

@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { CULINARY_DISHES, CulinaryDish } from '../data';
+import { assetUrl } from '../lib/asset';
 import { Utensils, Check, ExternalLink, Sparkles, ChefHat, Clock, Users, ChevronRight, Eye } from 'lucide-react';
 
 interface MariCuisineProps {
@@ -86,7 +87,7 @@ export const MariCuisine: React.FC<MariCuisineProps> = ({ onOpenConsultation, on
                 {/* Micro thumbnail preview */}
                 <div className="mt-3 w-full h-16 rounded-lg overflow-hidden border border-[#E5DFD5]">
                   <img
-                    src={dish.photos[0]}
+                    src={assetUrl(dish.photos[0])}
                     alt={dish.name}
                     className="w-full h-full object-cover transition-transform duration-300 hover:scale-105"
                     loading="lazy"
@@ -106,7 +107,7 @@ export const MariCuisine: React.FC<MariCuisineProps> = ({ onOpenConsultation, on
               {/* Main Photo View */}
               <div className="relative rounded-xl overflow-hidden aspect-[4/3] bg-black/40 border border-white/10 group">
                 <img
-                  src={activeDish.photos[activePhotoIdx]}
+                  src={assetUrl(activeDish.photos[activePhotoIdx])}
                   alt={`${activeDish.name} - фото ${activePhotoIdx + 1}`}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 cursor-pointer"
                   onClick={() =>
@@ -156,7 +157,7 @@ export const MariCuisine: React.FC<MariCuisineProps> = ({ onOpenConsultation, on
                       }`}
                     >
                       <img
-                        src={photo}
+                        src={assetUrl(photo)}
                         alt={`Миниатюра ${idx + 1}`}
                         className="w-full h-full object-cover"
                         loading="lazy"

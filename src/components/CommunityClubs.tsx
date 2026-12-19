@@ -1,5 +1,6 @@
 import React from 'react';
 import { COMMUNITY_CLUBS } from '../data';
+import { assetUrl } from '../lib/asset';
 import { Network, Sparkles, ArrowRight } from 'lucide-react';
 
 interface CommunityClubsProps {
@@ -41,7 +42,7 @@ export const CommunityClubs: React.FC<CommunityClubsProps> = ({ onOpenConsultati
                 {/* Visual */}
                 <div className="relative h-56 overflow-hidden bg-neutral-900">
                   <img
-                    src={club.image}
+                    src={assetUrl(club.image)}
                     alt={club.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"

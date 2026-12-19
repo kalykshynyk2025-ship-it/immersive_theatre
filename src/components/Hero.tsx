@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowRight, Sparkles, CheckCircle2, ShieldCheck, Users, Utensils, Drama, Hammer } from 'lucide-react';
+import { assetUrl } from '../lib/asset';
 
 interface HeroProps {
   onOpenConsultation: (subject?: string) => void;
@@ -90,7 +91,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onOpenPhotoModal
               
               <div className="relative rounded-2xl overflow-hidden border border-white/15 shadow-2xl bg-[#1A1B20]">
                 <img
-                  src="/photos/gazeta_theatre/gazeta_theatre_1.jpg"
+                  src={assetUrl('/photos/gazeta_theatre/gazeta_theatre_1.jpg')}
                   alt="Труппа иммерсивного театра Калык шынык в подлинных национальных костюмах"
                   className="w-full h-[420px] sm:h-[480px] object-cover hover:scale-105 transition-transform duration-700 cursor-pointer"
                   onClick={() =>
@@ -143,7 +144,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onOpenPhotoModal
           >
             <div className="w-12 h-12 rounded-lg overflow-hidden shrink-0 border border-white/20">
               <img
-                src="/photos/yalise_keche/yalise_keche_1.jpg"
+                src={assetUrl('/photos/yalise_keche/yalise_keche_1.jpg')}
                 alt="Спектакль"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform"
               />
@@ -165,7 +166,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onOpenPhotoModal
           >
             <div className="w-12 h-12 rounded-lg overflow-hidden shrink-0 border border-white/20">
               <img
-                src="/photos/kravec/kravec_1.jpg"
+                src={assetUrl('/photos/kravec/kravec_1.jpg')}
                 alt="Кулинария"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform"
               />
@@ -187,7 +188,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onOpenPhotoModal
           >
             <div className="w-12 h-12 rounded-lg overflow-hidden shrink-0 border border-white/20">
               <img
-                src="/photos/kukly/kukly_1.jpg"
+                src={assetUrl('/photos/kukly/kukly_1.jpg')}
                 alt="Ремёсла"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform"
               />
@@ -209,7 +210,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onOpenPhotoModal
           >
             <div className="w-12 h-12 rounded-lg overflow-hidden shrink-0 border border-white/20">
               <img
-                src="/photos/events_luzhniki_vdnh/events_luzhniki_vdnh_1.jpg"
+                src={assetUrl('/photos/events_luzhniki_vdnh/events_luzhniki_vdnh_1.jpg')}
                 alt="События"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform"
               />

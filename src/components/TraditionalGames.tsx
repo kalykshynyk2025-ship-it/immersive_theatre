@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ALL_GAMES, GAMES_PRICING } from '../data';
 import { Game } from '../types';
+import { assetUrl } from '../lib/asset';
 import { Trophy, Clock, MapPin, Eye, X, ArrowRight } from 'lucide-react';
 
 interface TraditionalGamesProps {
@@ -44,7 +45,7 @@ export const TraditionalGames: React.FC<TraditionalGamesProps> = ({ onOpenConsul
               <div>
                 <div className="relative h-48 overflow-hidden bg-neutral-900">
                   <img
-                    src={game.image}
+                    src={assetUrl(game.image)}
                     alt={game.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
