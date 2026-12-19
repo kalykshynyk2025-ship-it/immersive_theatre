@@ -1,0 +1,6 @@
+{
+  "name": "Калык шынык — Иммерсивный театр народов России",
+  "description": "Мобильная культурная платформа и иммерсивный театр народов России для корпоративных мероприятий, HR-программ и сообществ крупного бизнеса.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --color-mari-red: #8B1E24;
+    --color-mari-red-dark: #6D1419;
+    --color-mari-gold: #C59438;
+    --color-mari-linen: #FAF7F2;
+    --color-mari-dark: #131418;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: #18191E;
+    background-color: #FAF7F2;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Custom subtle ethnic and material patterns derived from Mari embroidery & craft photos */
+.ethnic-pattern-border {
+  background-image: radial-gradient(#8B1E24 0.75px, transparent 0.75px);
+  background-size: 8px 8px;
+}
+
+.mari-embroidery-line {
+  background-image: repeating-linear-gradient(
+    45deg,
+    #8B1E24,
+    #8B1E24 3px,
+    transparent 3px,
+    transparent 6px
+  );
+}
+
+.subtle-grid {
+  background-image: linear-gradient(to right, rgba(24, 25, 30, 0.04) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(24, 25, 30, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.subtle-grid-dark {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Smooth horizontal scrollbar hide */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

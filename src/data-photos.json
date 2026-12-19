@@ -1,0 +1,534 @@
+{
+  "kravec": {
+    "title": "Марийское блюдо кравец",
+    "albumUrl": "https://disk.yandex.ru/a/cLJGvzMbAi0xFA",
+    "items": [
+      {
+        "id": "c4dab3f599d11500a806ee0cc13ac45a1ba724746834b5b08f1b390af9667e43",
+        "name": "2026-09-06 14-27-05.JPG",
+        "webPath": "/photos/kravec/kravec_1.jpg",
+        "width": 4096,
+        "height": 3072,
+        "beauty": 4.85547
+      },
+      {
+        "id": "bf82cd9ee57291e66afb58e4021bd776248ffc832579564c6417507ca9096057",
+        "name": "2026-09-07 16-36-04.JPG",
+        "webPath": "/photos/kravec/kravec_2.jpg",
+        "width": 2560,
+        "height": 1920,
+        "beauty": 3.6719
+      },
+      {
+        "id": "662bc5f21a219196288905f9d82ddfde56c69f7ab61aff2a469dff7d8796b287",
+        "name": "2026-09-06 14-39-08.JPG",
+        "webPath": "/photos/kravec/kravec_3.jpg",
+        "width": 3072,
+        "height": 4096,
+        "beauty": 3.20295
+      },
+      {
+        "id": "ecd2f95ed73a217fad432f95a7ca57f4ad14a1015f5cee8d8ba48ef8c11df6e5",
+        "name": "2026-09-07 16-33-56.JPG",
+        "webPath": "/photos/kravec/kravec_4.jpg",
+        "width": 1920,
+        "height": 2560,
+        "beauty": 1.56203
+      },
+      {
+        "id": "0e92891aa26344b63c16f9b09cce591bc9f27e4f78ff317f3f3e53d55efb0785",
+        "name": "2026-09-06 13-38-39.JPG",
+        "webPath": "/photos/kravec/kravec_5.jpg",
+        "width": 3072,
+        "height": 4096,
+        "beauty": 1.47584
+      },
+      {
+        "id": "39312a47301ff5b72b375fbe30d35b2ff199232f8cbe469e3515f3b84663c210",
+        "name": "2026-09-06 14-04-48.JPG",
+        "webPath": "/photos/kravec/kravec_6.jpg",
+        "width": 3072,
+        "height": 4096,
+        "beauty": 1.25465
+      }
+    ]
+  },
+  "uyacha": {
+    "title": "Марийское блюдо Ӱяча",
+    "albumUrl": "https://disk.yandex.ru/a/XeKev9IGR_PHAA",
+    "items": [
+      {
+        "id": "38672e0898264d1a23a5fdbd7672f2ffe5e96af52412651f782271a05bfb2f02",
+        "name": "DSC04863.jpg",
+        "webPath": "/photos/uyacha/uyacha_1.jpg",
+        "width": 4000,
+        "height": 5019,
+        "beauty": 4.54739
+      },
+      {
+        "id": "410dd0f09d879344811d3c214682debd6c82652c0d9aca5f78c6aac9825f960e",
+        "name": "DSC04796.jpg",
+        "webPath": "/photos/uyacha/uyacha_2.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 3.68174
+      },
+      {
+        "id": "69755dbe4ce64c76cfc4bc7a13ef6d95f4cff6b907d0244842f7466aa64f16fe",
+        "name": "DSC04765.jpg",
+        "webPath": "/photos/uyacha/uyacha_3.jpg",
+        "width": 6000,
+        "height": 3483,
+        "beauty": 3.643
+      },
+      {
+        "id": "9a191a765adae466e97825638892525dae6ea2f44edefbe125e89f333bffedf0",
+        "name": "DSC04783.jpg",
+        "webPath": "/photos/uyacha/uyacha_4.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 3.57703
+      },
+      {
+        "id": "6806b23c463a6a390ad097e021672a68fddeaf83d9733c68387eed6337d35f80",
+        "name": "DSC04799.jpg",
+        "webPath": "/photos/uyacha/uyacha_5.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 2.37746
+      },
+      {
+        "id": "9444a999fd15cefad40f43121e40a7c7e7b76983dd029c13ccdd93386dfa9b36",
+        "name": "DSC04717.jpg",
+        "webPath": "/photos/uyacha/uyacha_6.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 2.32159
+      }
+    ]
+  },
+  "koman_melna": {
+    "title": "Марийское блюдо Коман мелна",
+    "albumUrl": "https://disk.yandex.ru/a/ML3r4Ft02FveRg",
+    "items": [
+      {
+        "id": "c35900940c392a2004e5d8f3dab14f17b9827ec3d898b5199aa646fd3bae0d1b",
+        "name": "DSC09759.JPG",
+        "webPath": "/photos/koman_melna/koman_melna_1.jpg",
+        "width": 4000,
+        "height": 6000,
+        "beauty": 2.90035
+      },
+      {
+        "id": "1a2b13164b1538e8cbc4153db4a603fc4450b43dff5ce4c17cd347dd9f975665",
+        "name": "DSC09720.JPG",
+        "webPath": "/photos/koman_melna/koman_melna_2.jpg",
+        "width": 4000,
+        "height": 6000,
+        "beauty": 2.12683
+      },
+      {
+        "id": "b74f50869dbf758b030a714cb551edf543f706d919be604b106cb9babb843ec6",
+        "name": "DSC09776.JPG",
+        "webPath": "/photos/koman_melna/koman_melna_3.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 1.92751
+      },
+      {
+        "id": "63ffb1f9d9b24943772809faa4958c08a59e70e40bff8e30bb81ce7b7f753c9a",
+        "name": "DSC09802.JPG",
+        "webPath": "/photos/koman_melna/koman_melna_4.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 1.16425
+      },
+      {
+        "id": "790c656969b2306f1853ed90a582852bf47ad7990a1fa9451cb0756b5cac30e7",
+        "name": "DSC09781.JPG",
+        "webPath": "/photos/koman_melna/koman_melna_5.jpg",
+        "width": 4000,
+        "height": 6000,
+        "beauty": 0.437033
+      },
+      {
+        "id": "f377ec2966216a0f5e75fac041e1a2173c3e5f3d11c2efeaf15f8714d6ba5843",
+        "name": "DSC09768.JPG",
+        "webPath": "/photos/koman_melna/koman_melna_6.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": -0.722011
+      }
+    ]
+  },
+  "salmamuno": {
+    "title": "Марийское блюдо салмамуно",
+    "albumUrl": "https://disk.yandex.ru/a/THnTLo5HCOgpZg",
+    "items": [
+      {
+        "id": "1fb8d2c7f08bb33bb5561c36477b7c576964b692cef44e82eca025a845f7e946",
+        "name": "DSC04900.jpg",
+        "webPath": "/photos/salmamuno/salmamuno_1.jpg",
+        "width": 5093,
+        "height": 4000,
+        "beauty": 3.50371
+      },
+      {
+        "id": "be800c6d3bf2d85b07db2404b7b2336d45fed3bf43382708bcc332152412a0ea",
+        "name": "DSC04867.jpg",
+        "webPath": "/photos/salmamuno/salmamuno_2.jpg",
+        "width": 4000,
+        "height": 6000,
+        "beauty": 2.88429
+      },
+      {
+        "id": "c9a5ddde2a86dbd52f1a35e3a74659926fe11e423b596a6914aec6de4871b68a",
+        "name": "DSC04828.jpg",
+        "webPath": "/photos/salmamuno/salmamuno_3.jpg",
+        "width": 4317,
+        "height": 4000,
+        "beauty": 2.31387
+      },
+      {
+        "id": "0c612c196c30b836974b4a3c88099f5b8007ba29506dfa7c008850b3f3b5051b",
+        "name": "DSC04864.jpg",
+        "webPath": "/photos/salmamuno/salmamuno_4.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 2.04473
+      },
+      {
+        "id": "9773a7b9a6ea4213c107ad2bf61327b4ef669fe83c91a605e8a230aabca8c19e",
+        "name": "DSC04644.jpg",
+        "webPath": "/photos/salmamuno/salmamuno_5.jpg",
+        "width": 6000,
+        "height": 2599,
+        "beauty": 1.41095
+      }
+    ]
+  },
+  "yalise_keche": {
+    "title": "Спектакль Ялысе кече (День в деревне)",
+    "albumUrl": "https://disk.yandex.ru/a/TB3mr629THJ11Q",
+    "items": [
+      {
+        "id": "300352b4acf8d6d4de032c97cf608deadb141ea0a42f89ab94ef6e9ee8b46b2d",
+        "name": "1666971684877.jpg",
+        "webPath": "/photos/yalise_keche/yalise_keche_1.jpg",
+        "width": 5232,
+        "height": 3052,
+        "beauty": 5.36444
+      },
+      {
+        "id": "eab95e97ba355d397bef9f07d7e0507cb127204ff119760ee3c189c73a884295",
+        "name": "1666971684515.jpg",
+        "webPath": "/photos/yalise_keche/yalise_keche_2.jpg",
+        "width": 6000,
+        "height": 3435,
+        "beauty": 4.11036
+      },
+      {
+        "id": "a4948d600d8f90c008007230877bb3413f89505136a1f766930ab9ef7b42b441",
+        "name": "1666971684106.jpg",
+        "webPath": "/photos/yalise_keche/yalise_keche_3.jpg",
+        "width": 5286,
+        "height": 3079,
+        "beauty": 3.35751
+      },
+      {
+        "id": "56bd5ab1633b85c37b564d52792767ea941d3c8ee95323ece194dc5024ac61fc",
+        "name": "1666971684229.jpg",
+        "webPath": "/photos/yalise_keche/yalise_keche_4.jpg",
+        "width": 6000,
+        "height": 3358,
+        "beauty": 1.88155
+      },
+      {
+        "id": "2f87648f6b91a2468567829c50997964d4fcdc8d931c38aca85a8d152b284718",
+        "name": "2026-09-21 15-40-07.JPG",
+        "webPath": "/photos/yalise_keche/yalise_keche_5.jpg",
+        "width": 1280,
+        "height": 957,
+        "beauty": 1.5116
+      },
+      {
+        "id": "f6537d97671b7c32879bcc0206463ec83032fa547267248fbdc713d2f6588ffc",
+        "name": "Ялысе кече 1.jpg",
+        "webPath": "/photos/yalise_keche/yalise_keche_6.jpg",
+        "width": 1600,
+        "height": 1067,
+        "beauty": 0.928156
+      }
+    ]
+  },
+  "vishivka": {
+    "title": "Марийская вышивка",
+    "albumUrl": "https://disk.yandex.ru/a/GsQe81qZQTsIRw",
+    "items": [
+      {
+        "id": "d67ae934ee4dac8ad3403ed9a3670a2dc730f5162ef32f438e3a2386453be5f4",
+        "name": "DSC00551.JPG",
+        "webPath": "/photos/vishivka/vishivka_1.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 3.35709
+      },
+      {
+        "id": "3e4c2e9daea0d65cc13a5494d9d9764f96fb69022ea6cfea652347e6d60c017a",
+        "name": "2026-06-28 14-43-16.JPG",
+        "webPath": "/photos/vishivka/vishivka_2.jpg",
+        "width": 3072,
+        "height": 4096,
+        "beauty": 3.1665
+      },
+      {
+        "id": "0bc99b8183d491f8db80fe585f71d5db36fa5f2ff0a820a82d2540900e8ef514",
+        "name": "DSC00447.JPG",
+        "webPath": "/photos/vishivka/vishivka_3.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 2.73221
+      },
+      {
+        "id": "ba3a2716a9137bb5ddc3182e6aec9a115a27a081bef8df0e0004369a9bee286d",
+        "name": "2026-06-28 14-43-20_55345007.JPG",
+        "webPath": "/photos/vishivka/vishivka_4.jpg",
+        "width": 3072,
+        "height": 4096,
+        "beauty": 1.95009
+      },
+      {
+        "id": "ffe94830dabcca381b66df5b6061cdea0b08da34817bf5624b97cddefbfe3737",
+        "name": "2023-09-01 18-57-57.JPG",
+        "webPath": "/photos/vishivka/vishivka_5.jpg",
+        "width": 2250,
+        "height": 4000,
+        "beauty": 1.53836
+      },
+      {
+        "id": "35ced9d9430169c2ac67efbcd26971b07c54facb54e2d463ca1e7c86b9d18155",
+        "name": "2023-09-01 18-33-08.JPG",
+        "webPath": "/photos/vishivka/vishivka_6.jpg",
+        "width": 2250,
+        "height": 4000,
+        "beauty": 0.954863
+      }
+    ]
+  },
+  "kukly": {
+    "title": "Мастер-класс Марийские куклы без иголки",
+    "albumUrl": "https://disk.yandex.ru/a/IfGq16oyJmnfWQ",
+    "items": [
+      {
+        "id": "f587f48722587426f47e563f9014cf488d408f1ca29f60075b9f2d90a4af653c",
+        "name": "1667643178940.jpg",
+        "webPath": "/photos/kukly/kukly_1.jpg",
+        "width": 4676,
+        "height": 3117,
+        "beauty": 4.10153
+      },
+      {
+        "id": "6e11c08ce45fd6428c462e6d95ec4776e55a9ae7feed1d2ec549f24d842e73df",
+        "name": "1667643378464.jpg",
+        "webPath": "/photos/kukly/kukly_2.jpg",
+        "width": 3962,
+        "height": 5354,
+        "beauty": 3.14591
+      },
+      {
+        "id": "00accad37d7d4ba7c6685b5e5451fef613f04cfde5bc61d85d20d7a534fdaa12",
+        "name": "DSC09772.JPG",
+        "webPath": "/photos/kukly/kukly_3.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 1.76275
+      },
+      {
+        "id": "801ead4d4847236c4ccef465995fb32cb7c9cae290ac9971b23c11ccc12aeea9",
+        "name": "1667643339522.jpg",
+        "webPath": "/photos/kukly/kukly_4.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 1.50255
+      },
+      {
+        "id": "e1db00c5b4404c46064a85bcba151111a0b4272735d8529e48b5379a3470ff45",
+        "name": "DSC01559.JPG",
+        "webPath": "/photos/kukly/kukly_5.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 1.07665
+      },
+      {
+        "id": "779de8347964040aef8594e01d84938bbdaf9a9f54bb1c14a4cb4ea264651288",
+        "name": "DSC01591.JPG",
+        "webPath": "/photos/kukly/kukly_6.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 1.07453
+      }
+    ]
+  },
+  "den_molodezhi": {
+    "title": "День молодежи 2026",
+    "albumUrl": "https://disk.yandex.ru/a/5Y3HHfxFLhmvUg",
+    "items": [
+      {
+        "id": "0905a67577e3ef4b1165a2820a7d9770f3c83179d58e0bc77a3a22b91a049c25",
+        "name": "2026-06-27 13-52-07.JPG",
+        "webPath": "/photos/den_molodezhi/den_molodezhi_1.jpg",
+        "width": 3072,
+        "height": 4096,
+        "beauty": 4.80039
+      },
+      {
+        "id": "7a0fecc41eb4903161a8c5694712990c567cd1228790c8f4264087ace0462448",
+        "name": "2026-06-27 13-52-08.JPG",
+        "webPath": "/photos/den_molodezhi/den_molodezhi_2.jpg",
+        "width": 3072,
+        "height": 4096,
+        "beauty": 4.07498
+      },
+      {
+        "id": "25b04ef1968c15245170f3219e2db45d25cbf2592217e3c2e3d3002536be255e",
+        "name": "2026-06-27 13-59-50.JPG",
+        "webPath": "/photos/den_molodezhi/den_molodezhi_3.jpg",
+        "width": 3072,
+        "height": 4096,
+        "beauty": 3.82262
+      },
+      {
+        "id": "39408c7e7c68972fbf99c4ebf9d498c40f65412a293180fee49862a9534430b2",
+        "name": "2026-06-27 13-59-55.JPG",
+        "webPath": "/photos/den_molodezhi/den_molodezhi_4.jpg",
+        "width": 3072,
+        "height": 4096,
+        "beauty": 3.64839
+      },
+      {
+        "id": "2640001f2ccad2231d05039bf18fadae9fca70b7b670bb78c433ea41be94b10f",
+        "name": "2026-06-27 14-00-04.JPG",
+        "webPath": "/photos/den_molodezhi/den_molodezhi_5.jpg",
+        "width": 3072,
+        "height": 4096,
+        "beauty": 3.12655
+      },
+      {
+        "id": "1f15a9b94fda657ee40826a6baa7637249458a0a52f98bd5bab43160627509df",
+        "name": "2026-06-27 14-03-11.JPG",
+        "webPath": "/photos/den_molodezhi/den_molodezhi_6.jpg",
+        "width": 3072,
+        "height": 4096,
+        "beauty": 3.06244
+      }
+    ]
+  },
+  "events_luzhniki_vdnh": {
+    "title": "Крупные мероприятия (Лужники, ВДНХ)",
+    "albumUrl": "https://disk.yandex.ru/a/nd7bWJB9YUoX7w",
+    "items": [
+      {
+        "id": "83163a766ad4345135c6bd9223bc52205e662927a116233a756079890aa75803",
+        "name": "2025-05-24 15-44-07.JPG",
+        "webPath": "/photos/events_luzhniki_vdnh/events_luzhniki_vdnh_1.jpg",
+        "width": 3000,
+        "height": 4000,
+        "beauty": 2.50012
+      },
+      {
+        "id": "43cf140a19e29f3c8570b13d27c296e36b6b06d3a8f1abf7cc1906b94d5c3f34",
+        "name": "2025-05-24 13-39-38.JPG",
+        "webPath": "/photos/events_luzhniki_vdnh/events_luzhniki_vdnh_2.jpg",
+        "width": 3000,
+        "height": 4000,
+        "beauty": 2.19177
+      },
+      {
+        "id": "a14b9d3c921b0ec1df236b2a6f7f140d7737724a91f7532a8a0b64e9d46e1d69",
+        "name": "2025-08-30 17-48-30.JPG",
+        "webPath": "/photos/events_luzhniki_vdnh/events_luzhniki_vdnh_3.jpg",
+        "width": 3472,
+        "height": 4624,
+        "beauty": 1.90689
+      },
+      {
+        "id": "1eea32727a591f64cc7891767e6939df85e39937ee58c61c75bd63afa1189489",
+        "name": "2025-08-30 17-58-32.JPG",
+        "webPath": "/photos/events_luzhniki_vdnh/events_luzhniki_vdnh_4.jpg",
+        "width": 3000,
+        "height": 1996,
+        "beauty": 1.71525
+      },
+      {
+        "id": "6c341660230b4db51bd39db48d510adcfb2467fb21c696edf050fe90e3a29a21",
+        "name": "2025-05-24 13-57-13.JPG",
+        "webPath": "/photos/events_luzhniki_vdnh/events_luzhniki_vdnh_5.jpg",
+        "width": 4000,
+        "height": 3000,
+        "beauty": 1.51712
+      },
+      {
+        "id": "040b6ad79963c3032ec092c76f98127f16422066296e2cf347fd046b7fba883a",
+        "name": "2025-05-24 15-02-38_1748115481559.JPG",
+        "webPath": "/photos/events_luzhniki_vdnh/events_luzhniki_vdnh_6.jpg",
+        "width": 2464,
+        "height": 3280,
+        "beauty": 1.47214
+      }
+    ]
+  },
+  "gazeta_theatre": {
+    "title": "Для газеты иммерсивный театр",
+    "albumUrl": "https://disk.yandex.ru/a/gaQ9GIVWdlLb9w",
+    "items": [
+      {
+        "id": "f8e8655139701e9955774430fac04aea761fa6255fde79e6a201765108b9b221",
+        "name": "DSC00356.jpg",
+        "webPath": "/photos/gazeta_theatre/gazeta_theatre_1.jpg",
+        "width": 5555,
+        "height": 4000,
+        "beauty": 7.11171
+      },
+      {
+        "id": "d82a45d8fea7c40879a6ee9e36a16f104173b85aa9b27e7fe4cd1590b332350d",
+        "name": "DSC01773.jpg",
+        "webPath": "/photos/gazeta_theatre/gazeta_theatre_2.jpg",
+        "width": 4000,
+        "height": 5028,
+        "beauty": 5.04992
+      },
+      {
+        "id": "3bea05a1f54988d58ef2c02ad832a890b031a04a9b49f67656fa74193886cdb3",
+        "name": "DSC03489.JPG",
+        "webPath": "/photos/gazeta_theatre/gazeta_theatre_3.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 3.69586
+      },
+      {
+        "id": "db03a7cae3c071e8ae59f006ba09c0aabf5379b1347ac7324033a27dcfc1c1d7",
+        "name": "DSC02960.JPG",
+        "webPath": "/photos/gazeta_theatre/gazeta_theatre_4.jpg",
+        "width": 6000,
+        "height": 4000,
+        "beauty": 3.61269
+      },
+      {
+        "id": "6dbe3ce323804a0c9abfc6972709fa19bdd96b6e96f45f18135b5a8262a9e6aa",
+        "name": "2025-02-01 12-10-56.JPG",
+        "webPath": "/photos/gazeta_theatre/gazeta_theatre_5.jpg",
+        "width": 2560,
+        "height": 1707,
+        "beauty": 3.39459
+      },
+      {
+        "id": "1b4f08fb6b753fcaa162e75af1ca5aa4f75f7c8f19d7103b92bb17fc07cc7638",
+        "name": "DSC01825.jpg",
+        "webPath": "/photos/gazeta_theatre/gazeta_theatre_6.jpg",
+        "width": 5630,
+        "height": 4000,
+        "beauty": 3.2261
+      }
+    ]
+  }
+}
